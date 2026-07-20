@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/C:/Users/nicol/Documents/NetBeansProjects/CPUSchedulingSimulator/src/main/Main.java</file>
+            <file>file:/C:/Users/nicol/Documents/NetBeansProjects/CPUSchedulingSimulator/src/algorithms/MLFQ.java</file>
+            <file>file:/C:/Users/nicol/Documents/NetBeansProjects/CPUSchedulingSimulator/src/model/GanttEntry.java</file>
+            <file>file:/C:/Users/nicol/Documents/NetBeansProjects/CPUSchedulingSimulator/src/algorithms/FCFS.java</file>
+            <file>file:/C:/Users/nicol/Documents/NetBeansProjects/CPUSchedulingSimulator/src/utils/OutputPrinter.java</file>
+            <file>file:/C:/Users/nicol/Documents/NetBeansProjects/CPUSchedulingSimulator/src/utils/MetricsCalculator.java</file>
+            <file>file:/C:/Users/nicol/Documents/NetBeansProjects/CPUSchedulingSimulator/src/utils/GanttChart.java</file>
+            <file>file:/C:/Users/nicol/Documents/NetBeansProjects/CPUSchedulingSimulator/src/ui/CPUSchedulingSimulatorFrame.java</file>
+        </group>
+    </open-files>
+</project-private>
